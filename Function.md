@@ -2,9 +2,9 @@
 
 **Toggle** is hex patch
 
-Available to turn on/off
+* Available to turn on/off
 
-Offset and Hex must be entered.
+* Offset and Hex must be entered.
 
 ### Toggle Hook
 
@@ -18,9 +18,9 @@ Offset and Hex must be entered.
 
 **Button On/Off** is hex patch
 
-Available to turn on/off
+* Available to turn on/off
 
-Offset and Hex must be entered.
+* Offset and Hex must be entered.
 
 **Button On/Off Hook** is hex hooking
 
