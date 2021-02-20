@@ -1,4 +1,4 @@
-### Patch
+## Patch
 
 **Toggle**, **Button On/Off** and **Patch** are hex patch
 
@@ -8,7 +8,7 @@
 
 * Offset and Hex must be entered.
 
-### Hook
+## Hook
 
 **Toggle Hook** and **Button On/Off Hook** are offset hooking
 
@@ -16,13 +16,13 @@
 
 * Offset must be entered.
 
-* If it's a **Property Type**(get, set)
+### * If it's a **Property Type**(get, set)
 
 1. You don't have to add the Field Offsets
 
 2. Offset in Menu Patch is Property Offsets (ex. get_hp)
 
-* If it's a **Field Type**
+### * If it's a **Field Type**
 
 1. You have to add the Field Offsets (ex. hpMonster address="0x50")
 
@@ -40,6 +40,6 @@
 
 **Button** is hex hooking
 
-### Category
+## Category
 
 **Category** is Category
