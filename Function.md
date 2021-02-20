@@ -4,7 +4,7 @@
 
 * Available to turn on/off
 
-* Only Patch unavailable to turn on/off
+* Only **Patch** unavailable to turn on/off
 
 * Offset and Hex must be entered.
 
