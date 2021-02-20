@@ -36,19 +36,17 @@
 
 * Multiple is enabled
 
+* **You have to setting the Min and Max Value**
+
 **Property Type** (get, set)
 
-1. You have to setting the Min and Max Value
+1. You don't have to add the Field Offsets
 
-2. You don't have to add the Field Offsets
-
-3. Offset in Menu Patch is Property Offsets (ex. get_hp address="0x1234567")
+2. Offset in Menu Patch is Property Offsets (ex. get_hp address="0x1234567")
 
 **Field Type**
 
-1. You have to setting the Min and Max Value
-
-2. You have to add the Field Offsets (ex. hp address="0x50")
+1. You have to add the Field Offsets (ex. hp address="0x50")
 
 2. Offset in Menu Patch is "Update" Method (Search in the dnSpy. Must be the same class)
 
