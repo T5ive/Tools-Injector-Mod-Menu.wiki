@@ -10,6 +10,10 @@
 
 - **Target Library:** If you don't know what this is, don't touch it!
 
+## Function List
+
+- You can double-click on the item to edit its value. 
+
 # About Page
 
 ![](https://i.imgur.com/lpNLWzw.png)
