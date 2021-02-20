@@ -63,3 +63,9 @@
 ## Category
 
 **Category** is Category
+
+## Others
+
+**Multiple** is Multiple Values
+
+If not set, it means that the value is equal to the set value.
