@@ -1,6 +1,6 @@
-## Patch
+# Patch
 
-### **Toggle**, **Button On/Off** and **Patch**
+## **Toggle**, **Button On/Off** and **Patch**
 
 * Available to turn on/off
 
@@ -8,9 +8,9 @@
 
 * Offset and Hex must be entered.
 
-## Hook
+# Hook
 
-### **Toggle Hook** and **Button On/Off Hook**
+## **Toggle Hook** and **Button On/Off Hook**
 
 * Available to turn on/off
 
@@ -28,7 +28,7 @@
 
 2. Offset in Menu Patch is "Update" Method (Search in the dnSpy. Must be the same class)
 
-### **Toggle Seek Bar**
+## **Toggle Seek Bar**
 
 * Available to turn on/off and Change the value bar
 
