@@ -2,26 +2,40 @@
 
 **Toggle** is hex patch
 
+Available to turn on/off
+
 Offset and Hex must be entered.
 
 ### Toggle Hook
 
-**Toggle Hook**
+**Toggle Hook** is hex hooking
 
-**Toggle Seek Bar**
+**Toggle Seek Bar** is hex hooking
 
-**Toggle Input Value**
+**Toggle Input Value** is hex hooking
 
-**Button On/Off**
+### Button On/Off
 
-**Button On/Off Hook**
+**Button On/Off** is hex patch
 
-**Button On/Off SeekBar**
+Available to turn on/off
 
-**Button On/Off Input Value**
+Offset and Hex must be entered.
 
-**Button**
+**Button On/Off Hook** is hex hooking
+
+**Button On/Off SeekBar** is hex hooking
+
+**Button On/Off Input Value** is hex hooking
+
+**Button** is hex hooking
+
+### Patch
 
 **Patch** is hex patch
+
+Unavailable to turn on/off
+
+Offset and Hex must be entered.
 
 **Category**
