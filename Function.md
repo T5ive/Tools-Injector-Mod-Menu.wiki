@@ -72,6 +72,16 @@
 
 ## **Button**
 
+* Offset must be entered.
+
+1. You have to add the Method Offsets (ex. Getgold(int gold, bool giveAways) address="0x1234567")
+
+2. You have to add the Method Args 
+
+* **Type** = bool, int
+
+* **Value** = true, 100, seekbar_0_100, inputvalue
+
 ## Category
 
 **Category** is Category
