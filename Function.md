@@ -1,6 +1,6 @@
 ## Patch
 
-**Toggle**, **Button On/Off** and **Patch** are hex patch
+### **Toggle**, **Button On/Off** and **Patch** are hex patch
 
 * Available to turn on/off
 
@@ -10,19 +10,19 @@
 
 ## Hook
 
-**Toggle Hook** and **Button On/Off Hook** are offset hooking
+### **Toggle Hook** and **Button On/Off Hook** are offset hooking
 
 * Available to turn on/off
 
 * Offset must be entered.
 
-### If it's a **Property Type**(get, set)
+**Property Type** (get, set)
 
 1. You don't have to add the Field Offsets
 
 2. Offset in Menu Patch is Property Offsets (ex. get_invisible address="0x1234567")
 
-### If it's a **Field Type**
+**Field Type**
 
 1. You have to add the Field Offsets (ex. invisible address="0x50")
 
