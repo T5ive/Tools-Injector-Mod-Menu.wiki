@@ -28,7 +28,29 @@
 
 2. Offset in Menu Patch is "Update" Method (Search in the dnSpy. Must be the same class)
 
-**Toggle Seek Bar** is hex hooking
+### **Toggle Seek Bar** is hex hooking
+
+* Available to turn on/off and Change the value bar
+
+* Offset must be entered.
+
+* Multiple is enabled
+
+**Property Type** (get, set)
+
+1. You have to setting the Min and Max Value
+
+2. You don't have to add the Field Offsets
+
+3. Offset in Menu Patch is Property Offsets (ex. get_hp address="0x1234567")
+
+**Field Type**
+
+1. You have to setting the Min and Max Value
+
+2. You have to add the Field Offsets (ex. hp address="0x50")
+
+2. Offset in Menu Patch is "Update" Method (Search in the dnSpy. Must be the same class)
 
 **Toggle Input Value** is hex hooking
 
