@@ -1,3 +1,5 @@
+## Prerequisites
+
 Before we can jump head first into working a template, we need to go over a few things.
 
 * AN EXPERIENCED MODDER, NOT A BEGINNER: You should be able to mod any games in general (does not need to be a protected games), like modifying .so files, dll files, smali files, etc.
