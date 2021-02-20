@@ -16,13 +16,13 @@
 
 * Offset must be entered.
 
-### * If it's a **Property Type**(get, set)
+### If it's a **Property Type**(get, set)
 
 1. You don't have to add the Field Offsets
 
 2. Offset in Menu Patch is Property Offsets (ex. get_invisible address="0x1234567")
 
-### * If it's a **Field Type**
+### If it's a **Field Type**
 
 1. You have to add the Field Offsets (ex. invisible address="0x50")
 
