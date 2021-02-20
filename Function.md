@@ -52,15 +52,15 @@
 
 2. Offset in Menu Patch is "Update" Method (Search in the dnSpy. Must be the same class)
 
-**Toggle Input Value**
+## **Toggle Input Value**
 
 
 
-**Button On/Off SeekBar**
+## **Button On/Off SeekBar**
 
-**Button On/Off Input Value**
+## **Button On/Off Input Value**
 
-**Button**
+## **Button**
 
 ## Category
 
