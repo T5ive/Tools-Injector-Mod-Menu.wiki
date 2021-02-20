@@ -8,15 +8,31 @@
 
 * Offset and Hex must be entered.
 
-### Toggle Hook
+### Hook
 
-**Toggle Hook** is hex hooking
+**Toggle Hook** and **Button On/Off Hook** are offset hooking
+
+* Available to turn on/off
+
+* Offset must be entered.
+
+* If it's a **Property Type**(get, set)
+
+1. You don't have to add the Field Offsets
+
+2. Offset in Menu Patch is Property Offsets (ex. get_hp)
+
+* If it's a **Field Type**
+
+1. You have to add the Field Offsets (ex. hpMonster address="0x50")
+
+2. Offset in Menu Patch is "Update" Method (Search in the dnSpy)
 
 **Toggle Seek Bar** is hex hooking
 
 **Toggle Input Value** is hex hooking
 
-**Button On/Off Hook** is hex hooking
+
 
 **Button On/Off SeekBar** is hex hooking
 
