@@ -1,6 +1,6 @@
 ## Patch
 
-### **Toggle**, **Button On/Off** and **Patch** are hex patch
+### **Toggle**, **Button On/Off** and **Patch**
 
 * Available to turn on/off
 
@@ -10,7 +10,7 @@
 
 ## Hook
 
-### **Toggle Hook** and **Button On/Off Hook** are offset hooking
+### **Toggle Hook** and **Button On/Off Hook**
 
 * Available to turn on/off
 
@@ -28,7 +28,7 @@
 
 2. Offset in Menu Patch is "Update" Method (Search in the dnSpy. Must be the same class)
 
-### **Toggle Seek Bar** is hex hooking
+### **Toggle Seek Bar**
 
 * Available to turn on/off and Change the value bar
 
@@ -52,15 +52,15 @@
 
 2. Offset in Menu Patch is "Update" Method (Search in the dnSpy. Must be the same class)
 
-**Toggle Input Value** is hex hooking
+**Toggle Input Value**
 
 
 
-**Button On/Off SeekBar** is hex hooking
+**Button On/Off SeekBar**
 
-**Button On/Off Input Value** is hex hooking
+**Button On/Off Input Value**
 
-**Button** is hex hooking
+**Button**
 
 ## Category
 
