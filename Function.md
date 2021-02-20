@@ -34,8 +34,10 @@ Offset and Hex must be entered.
 
 **Patch** is hex patch
 
-Unavailable to turn on/off
+* Unavailable to turn on/off
 
-Offset and Hex must be entered.
+* Offset and Hex must be entered.
 
-**Category**
+### Category
+
+**Category** is Category
