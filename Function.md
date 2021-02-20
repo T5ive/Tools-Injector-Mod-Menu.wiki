@@ -20,13 +20,13 @@
 
 1. You don't have to add the Field Offsets
 
-2. Offset in Menu Patch is Property Offsets (ex. get_hp)
+2. Offset in Menu Patch is Property Offsets (ex. get_invisible address="0x1234567")
 
 ### * If it's a **Field Type**
 
-1. You have to add the Field Offsets (ex. hpMonster address="0x50")
+1. You have to add the Field Offsets (ex. invisible address="0x50")
 
-2. Offset in Menu Patch is "Update" Method (Search in the dnSpy)
+2. Offset in Menu Patch is "Update" Method (Search in the dnSpy. Must be the same class)
 
 **Toggle Seek Bar** is hex hooking
 
