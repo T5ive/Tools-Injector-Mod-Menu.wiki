@@ -8,6 +8,4 @@
 
 4. [Function](https://github.com/T5ive/Tools-Injector-Mod-Menu/wiki/Function)
 
-5. [How To Use](https://github.com/T5ive/Tools-Injector-Mod-Menu/wiki/How-to-use)
-
-6. [Your Own Theme](https://github.com/T5ive/Tools-Injector-Mod-Menu/wiki/Your-Own-Theme)
+5. [Your Own Theme](https://github.com/T5ive/Tools-Injector-Mod-Menu/wiki/Your-Own-Theme)
