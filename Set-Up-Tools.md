@@ -13,6 +13,6 @@ Input your message in Toast Textbox then press the "+" button
 **After completing the settings, press "Save Settings" Button. Don't forget to press save!**
 
 
-### Logs issues
+### Logs issues (Compiling ignoring errors)
 
 After pressing save, go to "settings.json" And change `"debugMode":false` to `"debugMode":true`
