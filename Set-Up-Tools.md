@@ -6,9 +6,11 @@ Input your message in Toast Textbox then press the "+" button
 
 ### Logo
 
+**Mehod 1**
+
 1. Choose your pictures, no need to compress images and encrypt pictures. Because the program makes it already
 
-Or
+**Mehod 2**
 
 1. Compress images at [Compress PNG](https://compresspng.com/)
 
@@ -16,6 +18,7 @@ Or
 
 **After completing the settings, press "Save Settings" Button. Don't forget to press save!**
 
+If the icon doesn't appear, follow the method 2
 
 ### Logs issues (Compiling ignoring errors)
 
