@@ -16,6 +16,8 @@ Input your message in Toast Textbox then press the "+" button
 
 2. Encode the compressed image at [Image to Base64](https://codebeautify.org/image-to-base64-converter)
 
+3. Copy the base64 encrypted image and input to the tool
+
 **After completing the settings, press "Save Settings" Button. Don't forget to press save!**
 
 If the icon doesn't appear, follow the method 2
