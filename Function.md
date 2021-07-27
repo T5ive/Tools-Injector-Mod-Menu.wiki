@@ -88,6 +88,6 @@
 
 * Ex. First row = Multiple Damage
 
-* (Second row) = **Field Type** = bool (your turn)
+* (Second row): The **Field Type** = bool (your turn)
 
 * Enter the number 1
