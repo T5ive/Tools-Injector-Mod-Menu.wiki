@@ -80,10 +80,14 @@
 
 ### Value
 
-* **Button On/off & Toggle**
-
 * The value you want to change 
 
 ### Links
 
-* The links it just check the value of tartget
+* Enter the number of table rows that you want to link ([Unlink Tutorail](https://platinmods.com/threads/how-to-unlink-functions-in-il2cpp-and-other-native-games.130436/))
+
+* Ex. First row = Multiple Damage
+
+* (Second row) = **Field Type** = bool (your turn)
+
+* Enter the number 1
