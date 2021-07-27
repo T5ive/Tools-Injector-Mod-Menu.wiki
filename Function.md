@@ -62,7 +62,7 @@
 
 * If target is "Field Type" select "void"
 
-* **Field Type:** Tartget Type
+* **Field Type:** Field tartget Type
 
 * **Field Offset:** Field tartget offset
 
