@@ -14,21 +14,11 @@
 
 ## **Toggle Hook** and **Button On/Off Hook**
 
+![](https://i.imgur.com/ATSVypy.png)
+
 * Available to turn on/off
 
 * Offset must be entered.
-
-**Property Type** (get, set)
-
-1. You don't have to add the Field Offsets
-
-2. Offset in Menu Patch is Property Offsets (ex. get_invisible address="0x1234567")
-
-**Field Type**
-
-1. You have to add the Field Offsets (ex. invisible address="0x50")
-
-2. Offset in Menu Patch is "Update" Method (Search in the dnSpy. Must be the same class)
 
 ## **Seek Bar**, **SeekBar Toggle**, **Input Value** and **Input On/Off**
 
