@@ -78,6 +78,12 @@
 
 * Field tartget offset
 
-* (Button On/off & Toggle)**Value:** The value you want to change 
+### Value
 
-* **Links:** The links it just check the value of tartget
+* **Button On/off & Toggle**
+
+* The value you want to change 
+
+### Links
+
+* The links it just check the value of tartget
