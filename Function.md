@@ -8,7 +8,7 @@
 
 ## **Hook Button**
 
-## **Button** and **Input Button**
+### **Button** and **Input Button**
 
 ![](https://i.imgur.com/l5maXGC.png)
 
@@ -22,7 +22,7 @@
 
 ## **Hook Button On/Off & Toggle**
 
-## **Button On/Off Hook** and **Toggle Hook**
+### **Button On/Off Hook** and **Toggle Hook**
 
 ![](https://i.imgur.com/ATSVypy.png)
 
@@ -30,7 +30,7 @@
 
 ## **Hook Input**
 
-## **Seek Bar**, **SeekBar Toggle**, **Input Value** and **Input On/Off**
+### **Seek Bar**, **SeekBar Toggle**, **Input Value** and **Input On/Off**
 
 ![](https://i.imgur.com/lLn7Cp5.png)
 
@@ -40,13 +40,11 @@
 
 * 'Input Valuetype' set 0 for unlimited value
 
-
 ***
-
 
 # Patch
 
-## **Button On/Off**, **Toggle** and **Label**
+### **Button On/Off**, **Toggle** and **Label**
 
 ![](https://i.imgur.com/1HhOGLj.png)
 
