@@ -60,9 +60,9 @@
 
 * **Type:** Property tartget type ([Property Tutorial](https://polarmods.com/threads/%F0%9F%8E%83-hooking-part-2-how-to-hook-a-function-with-menu-%F0%9F%8E%83.1539/))
 
-** If target is "Field Type" select **"void"**
+* If target is "Field Type" select **"void"**
 
-** **Links** just check the value of the Property target
+> * **Links** just check the value of the Property target
 
 * **Field Type:** Field tartget Type
 
