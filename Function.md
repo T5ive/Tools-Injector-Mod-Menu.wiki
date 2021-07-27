@@ -1,32 +1,14 @@
-# Patch
+## Category
 
-## **Button On/Off**, **Toggle** and **Label**
+![](https://i.imgur.com/02MQgbR.png)
 
-![](https://i.imgur.com/1HhOGLj.png)
+**Category** is Category
 
-* Available to turn on/off
-
-* Only **Label** unavailable to turn on/off
+***
 
 # Hook
 
-## **Toggle Hook** and **Button On/Off Hook**
-
-![](https://i.imgur.com/ATSVypy.png)
-
-* Available to turn on/off
-
-## **Seek Bar**, **SeekBar Toggle**, **Input Value** and **Input On/Off**
-
-![](https://i.imgur.com/lLn7Cp5.png)
-
-* **Seek Bar** and **Input Value** Available to Change the value bar
-
-* **Toggle** and **On/Off** Available to turn on/off and Change the value bar by hold click value
-
-* 'Input Valuetype' set 0 for unlimited value
-
-## **Button**
+## **Hook Button**
 
 ## **Button** and **Input Button**
 
@@ -40,9 +22,43 @@
 
 * Values(Args) = 50, value, 100
 
-## Category
+## **Hook Button On/Off & Toggle**
 
-**Category** is Category
+## **Button On/Off Hook** and **Toggle Hook**
+
+![](https://i.imgur.com/ATSVypy.png)
+
+* Available to turn on/off
+
+## **Hook Input**
+
+## **Seek Bar**, **SeekBar Toggle**, **Input Value** and **Input On/Off**
+
+![](https://i.imgur.com/lLn7Cp5.png)
+
+* **Seek Bar** and **Input Value** Available to Change the value bar
+
+* **Toggle** and **On/Off** Available to turn on/off and Change the value bar by hold click value
+
+* 'Input Valuetype' set 0 for unlimited value
+
+
+***
+
+
+# Patch
+
+## **Button On/Off**, **Toggle** and **Label**
+
+![](https://i.imgur.com/1HhOGLj.png)
+
+* Available to turn on/off
+
+* Only **Label** unavailable to turn on/off
+
+
+***
+
 
 ## Others
 
