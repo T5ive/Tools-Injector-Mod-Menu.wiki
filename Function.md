@@ -24,9 +24,7 @@
 
 **Button On/Off Hook** and **Toggle Hook**
 
-![](https://i.imgur.com/ATSVypy.png)
-
-* Available to turn on/off
+![](https://i.imgur.com/7EmHpAW.png)
 
 ## **Hook Input**
 
@@ -47,8 +45,6 @@
 **Button On/Off**, **Toggle** and **Label**
 
 ![](https://i.imgur.com/1HhOGLj.png)
-
-* Available to turn on/off
 
 * Only **Label** unavailable to turn on/off
 
