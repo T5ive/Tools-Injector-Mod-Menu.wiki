@@ -2,7 +2,7 @@
 
 ## Main settings
 
-![](https://i.imgur.com/bjKD22M.png)
+![](https://i.imgur.com/O2bWiJP.png)
 
 - **Name Game:** cannot not be empty.
 
