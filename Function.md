@@ -56,9 +56,9 @@
 
 * **Offset:**: Method target offset
 
-* If target is "Field Type" the **Offset** must be PlayerLoop Method (EarlyUpdate, FixedUpdate, Initialization, PostLateUpdate, PreLateUpdate, PreUpdate, TimeUpdate and Update) ([Tutorial](https://polarmods.com/threads/%F0%9F%8E%83-hooking-part-1-how-to-hook-a-field-with-mod-menu-%F0%9F%8E%83.1536/)) ([PlayerLoop](https://docs.unity3d.com/ScriptReference/PlayerLoop.Update.html))
+* If target is "Field Type" the **Offset** must be PlayerLoop Method (EarlyUpdate, FixedUpdate, Initialization, PostLateUpdate, PreLateUpdate, PreUpdate, TimeUpdate and Update) ([Field Tutorial](https://polarmods.com/threads/%F0%9F%8E%83-hooking-part-1-how-to-hook-a-field-with-mod-menu-%F0%9F%8E%83.1536/)) ([PlayerLoop](https://docs.unity3d.com/ScriptReference/PlayerLoop.Update.html))
 
-* **Type:** Tartget type
+* **Type:** Property tartget type ([Property Tutorial](https://polarmods.com/threads/%F0%9F%8E%83-hooking-part-2-how-to-hook-a-function-with-menu-%F0%9F%8E%83.1539/))
 
 * If target is "Field Type" select "void"
 
