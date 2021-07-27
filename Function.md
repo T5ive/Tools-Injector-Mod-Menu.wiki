@@ -34,9 +34,9 @@
 
 ![](https://i.imgur.com/lLn7Cp5.png)
 
-* **Toggle** and **On/Off** Available to turn on/off and Change the value bar by hold click value
-
 * **Seek Bar** and **Input Value** Available to Change the value bar
+
+* **Toggle** and **On/Off** Available to turn on/off and Change the value bar by hold click value
 
 * Offset must be entered
 
