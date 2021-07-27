@@ -52,6 +52,10 @@
 
 ## Explain
 
+### Name Cheat
+
+* Show in menu
+
 ### Name (notice)
 
 * It doesn't matter, just give you a name to remember
