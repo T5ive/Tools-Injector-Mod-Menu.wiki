@@ -28,15 +28,17 @@
 
 ## **Button**
 
-* Offset must be entered.
+## **Button** and **Input Button**
 
-1. You have to add the Method Offsets (ex. Getgold(int gold, bool giveAways) address="0x1234567")
+![](https://i.imgur.com/l5maXGC.png)
 
-2. You have to add the Method Args 
+* **Input Button** set 0 for unlimited value
 
-* **Type** = bool, int
+* **Input Button** in Values (Args) have to set "value" for Input Button Value
 
-* **Value** = true, 100, seekbar_0_100, inputvalue
+* Ex. Type(Args) = int, int, int
+
+* Values(Args) = 50, value, 100
 
 ## Category
 
