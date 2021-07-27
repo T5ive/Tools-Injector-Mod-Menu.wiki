@@ -8,8 +8,6 @@
 
 * Only **Label** unavailable to turn on/off
 
-* Offset and Hex must be entered.
-
 # Hook
 
 ## **Toggle Hook** and **Button On/Off Hook**
@@ -18,8 +16,6 @@
 
 * Available to turn on/off
 
-* Offset must be entered.
-
 ## **Seek Bar**, **SeekBar Toggle**, **Input Value** and **Input On/Off**
 
 ![](https://i.imgur.com/lLn7Cp5.png)
@@ -27,10 +23,6 @@
 * **Seek Bar** and **Input Value** Available to Change the value bar
 
 * **Toggle** and **On/Off** Available to turn on/off and Change the value bar by hold click value
-
-* Offset must be entered
-
-* Multiple is enabled
 
 * 'Input Valuetype' set 0 for unlimited value
 
