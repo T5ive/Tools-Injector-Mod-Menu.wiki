@@ -1,10 +1,12 @@
 # Patch
 
-## **Toggle**, **Button On/Off** and **Patch**
+## **Button On/Off**, **Toggle** and **Label**
+
+![](https://i.imgur.com/4uSxYRu.png)
 
 * Available to turn on/off
 
-* Only **Patch** unavailable to turn on/off
+* Only **Label** unavailable to turn on/off
 
 * Offset and Hex must be entered.
 
