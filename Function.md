@@ -30,47 +30,17 @@
 
 2. Offset in Menu Patch is "Update" Method (Search in the dnSpy. Must be the same class)
 
-## **Toggle Seek Bar** and **Button On/Off SeekBar**
+## **Seek Bar**, **SeekBar Toggle**, **Input Value** and **Input On/Off**
 
-* Available to turn on/off and Change the value bar
+![](https://i.imgur.com/lLn7Cp5.png)
 
-* Offset must be entered.
+* Available to turn on/off and Change the value bar (Toggle and On/Off)
 
-* Multiple is enabled
-
-* **You have to setting the Min and Max Value**
-
-**Property Type** (get, set)
-
-1. You don't have to add the Field Offsets
-
-2. Offset in Menu Patch is Property Offsets (ex. get_hp address="0x1234567")
-
-**Field Type**
-
-1. You have to add the Field Offsets (ex. hp address="0x50")
-
-2. Offset in Menu Patch is "Update" Method (Search in the dnSpy. Must be the same class)
-
-## **Toggle Input Value** and **Button On/Off Input Value**
-
-* Available to turn on/off and Change the value bar
-
-* Offset must be entered.
+* Offset must be entered
 
 * Multiple is enabled
 
-**Property Type** (get, set)
-
-1. You don't have to add the Field Offsets
-
-2. Offset in Menu Patch is Property Offsets (ex. get_hp address="0x1234567")
-
-**Field Type**
-
-1. You have to add the Field Offsets (ex. hp address="0x50")
-
-2. Offset in Menu Patch is "Update" Method (Search in the dnSpy. Must be the same class)
+* 'Input Valuetype' set 0 for unlimited value
 
 ## **Button**
 
