@@ -70,9 +70,13 @@
 
 * **Links** just check the value of the Property target
 
-* **Field Type:** Field tartget Type
+### Field Type
 
-* **Field Offset:** Field tartget offset
+* Field tartget Type
+
+### Field Offset
+
+* Field tartget offset
 
 * (Button On/off & Toggle)**Value:** The value you want to change 
 
