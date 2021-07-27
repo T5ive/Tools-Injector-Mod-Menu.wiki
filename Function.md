@@ -2,7 +2,7 @@
 
 ## **Button On/Off**, **Toggle** and **Label**
 
-![](https://i.imgur.com/4uSxYRu.png)
+![](https://i.imgur.com/1HhOGLj.png)
 
 * Available to turn on/off
 
