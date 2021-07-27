@@ -2,8 +2,6 @@
 
 ![](https://i.imgur.com/02MQgbR.png)
 
-**Category** is Category
-
 ***
 
 # Hook
