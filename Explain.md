@@ -12,7 +12,9 @@
 
 ## Function List
 
-- You can double-click on the item to edit its value. 
+- Double-click on the item to edit its value. 
+
+- Right-click on the table to Add or Remove items
 
 # About Page
 
