@@ -12,9 +12,11 @@
 
 ## Function List
 
-- Double-click on the item to edit its value. 
+- Double-click on the item to edit its value
 
-- Right-click on the table to Add or Remove items
+- Click "Add Function" or Right-click on the table to select Add items
+
+- Click "Remove" or Right-click on the item to Remove items
 
 # About Page
 
