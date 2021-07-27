@@ -1,4 +1,4 @@
-## Category
+# Category
 
 ![](https://i.imgur.com/02MQgbR.png)
 
@@ -50,4 +50,22 @@
 
 ***
 
-## Others
+## Explain
+
+* **Name (notice):** It doesn't matter, just give you a name to remember
+
+* **Offset:**: Method target offset
+
+* If target is "Field Type" Method target is "Update" Method or something else ([Tutorial](https://polarmods.com/threads/%F0%9F%8E%83-hooking-part-1-how-to-hook-a-field-with-mod-menu-%F0%9F%8E%83.1536/))
+
+* **Type:** Tartget type
+
+* If target is "Field Type" select "void"
+
+* **Field Type:** Tartget Type
+
+* **Field Offset:** Field tartget offset
+
+* (Button On/off & Toggle)**Value:** The value you want to change 
+
+* **Links:**
