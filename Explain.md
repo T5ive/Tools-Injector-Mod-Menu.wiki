@@ -57,3 +57,11 @@ If you are not using a standard theme Make some code edits to connect to your th
 # About Page
 
 ![](https://i.imgur.com/AgkDbe9.png)
+
+- **Logs:** Write the logs in log box
+
+- **Remove temp:** Always delete the temp directory after compiling
+
+- **Check new version:** Check new version on start
+
+- **Always Overwrite:** Will not show a message box asking if you want to overwrite?
