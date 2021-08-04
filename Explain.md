@@ -28,11 +28,13 @@
 
 ## Compile Android Package (APK)
 
-- **Decompile:** ecompile the apk target
+- **Decompile:** Decompile the apk target
 
 - **Compile:** Compile the apk target
 
 - **Full Compile APK 1, 2:** In the "Function List", the values must be entered. [In the "Function List", a value must be entered.](Details Method 1-2)
+
+**Compile Menu:** Compile menu only (will not auto-inject)
 
 **Temp Modify Directory:** The directory where modified files were made. Before compiling
 
