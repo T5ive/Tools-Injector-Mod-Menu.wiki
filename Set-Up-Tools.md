@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Z2Yz9Yg.png)
+![](https://i.imgur.com/OSUFUhl.png)
 
 ### Toast
 
@@ -18,13 +18,9 @@ Input your message in Toast Textbox then press the "+" button
 
 3. Copy the base64 encrypted image and input to the tool
 
-**Method 3**
-
-* Leave the **Method 2** blank to not display the menu
-
 **After completing the settings, press "Save Settings" Button. Don't forget to press save!**
 
-If the icon doesn't appear, follow the method 2
+If method 1 the icon doesn't appear, follow the method 2
 
 ### Logs issues (Compiling ignoring errors)
 
