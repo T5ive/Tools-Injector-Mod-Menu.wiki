@@ -10,34 +10,38 @@
 
 **Don't change or delete these if you don't know how they work**
 
-1. **MyLibName** in MainActivity.java
+1. In MainActivity.java
+
+1.1 **MyLibName**
+
+1.2 **"com.unity3d.player.UnityPlayerActivity"**
 
 2. **MyLibName** in Android.mk
 
 3. **(ChangeABIHere)** in Application.mk
 
-4. **//ToastHere** in Toast.h
-
-5. **(yourName)**, **(yourSite)**, **(yourText)**, **(yourImage)**, **//(TFiveEndCredit)** in Menu.h
+4. **(yourName)**, **(yourSite)**, **(yourText)**, **(yourImage)**, **//(TFiveEndCredit)** in Menu.h
 
 **Don't change these!!**
 
 In **Main.cpp**
 
-1. **//VariableHere**
+1. **(yourTargetLibName)**
 
-2. **//NewVariableHere**
+2. **//VariableHere**
 
-3. **//NewMethodHere**
+3. **//NewVariableHere**
 
-4. **(yourTargetLibName)**
+4. **//NewMethodHere**
 
-5. **//(yourFeaturesList)**
+5. **//(hackThread64)**
 
-6. **(yourEndCredit)**
+6. **//(hackThread)**
 
-7. **//(yourFeatures)**
+7. **//ToastHere**
 
-8. **//(hackThread64)**
+8. **//(yourFeaturesList)**
 
-9. **//(hackThread)**
+9. **(yourEndCredit)**
+
+10. **//(yourFeatures)**
