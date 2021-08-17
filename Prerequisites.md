@@ -12,7 +12,7 @@ Before we can jump head first into working a template, we need to go over a few 
 
 3. [Java 8](https://java.com/en/download/) or [JDK 8](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html), doesn't matter which one
 
-4. .NET Framework 4.7.2 or above
+4. .NET Framework 4.8
 
 ### Softwares you might need
 
