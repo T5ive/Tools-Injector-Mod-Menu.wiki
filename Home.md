@@ -9,3 +9,5 @@
 4. [Function](https://github.com/T5ive/Tools-Injector-Mod-Menu/wiki/Function)
 
 5. [Your Own Theme](https://github.com/T5ive/Tools-Injector-Mod-Menu/wiki/Your-Own-Theme)
+
+6. [Video Tutorial](https://github.com/T5ive/Tools-Injector-Mod-Menu/wiki/Video-Tutorial)
