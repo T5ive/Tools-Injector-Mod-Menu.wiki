@@ -1,3 +1,3 @@
 1. Tutorial by TFive
 
-https://www.youtube.com/watch?v=zgJU8yRooTU
+[![](http://img.youtube.com/vi/zgJU8yRooTU/0.jpg)](https://www.youtube.com/watch?v=zgJU8yRooTU"")
