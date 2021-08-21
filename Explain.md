@@ -20,6 +20,8 @@
 
 - Click "Remove" or Right-click on the item to Remove items
 
+- Right-click on the item to move up or move down item
+
 # Compile Page
 
 ![](https://i.imgur.com/zTCuAAL.png)
