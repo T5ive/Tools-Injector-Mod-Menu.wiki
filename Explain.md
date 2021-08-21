@@ -24,15 +24,11 @@
 
 # Compile Page
 
-![](https://i.imgur.com/zTCuAAL.png)
+![](https://i.imgur.com/vdRWM8H.png)
 
 - Support drag and drop apk, apks and xapk on the tool
 
 ## Compile Android Package (APK)
-
-- **Decompile:** Decompile the apk target
-
-- **Compile:** Compile the apk target
 
 - **Full Compile APK 1, 2:** In the "Function List", the values must be entered. [In the "Function List", a value must be entered.](Details Method 1-2)
 
@@ -58,12 +54,17 @@ If you are not using a standard theme Make some code edits to connect to your th
 
 # About Page
 
-![](https://i.imgur.com/AgkDbe9.png)
+![](https://i.imgur.com/W5of12D.png)
 
-- **Logs:** Write the logs in log box
+- **Always Overwrite:** Will not show a message box asking if you want to overwrite?
 
-- **Remove temp:** Always delete the temp directory after compiling
+- **Merge Apk:** Merge the xApk or Apks to a Apk
 
 - **Check new version:** Check new version on start
 
-- **Always Overwrite:** Will not show a message box asking if you want to overwrite?
+- **Remove temp:** Always delete the temp directory after compiling
+
+- **Open Output:** Open ouput directory after compile
+
+- **Add TFive Credit:** Add TFive Credit in mod menu
+
