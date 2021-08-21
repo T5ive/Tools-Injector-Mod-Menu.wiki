@@ -54,13 +54,13 @@ If you are not using a standard theme Make some code edits to connect to your th
 
 # About Page
 
-![](https://i.imgur.com/W5of12D.png)
+![](https://i.imgur.com/rbWMSOw.png)
+
+- **Merge Apk:** Merge the xApk or Apks to a Apk
 
 - **Remove temp:** Always delete the temp directory after compiling
 
 - **Always Overwrite:** Will not show a message box asking if you want to overwrite?
-
-- **Merge Apk:** Merge the xApk or Apks to a Apk
 
 - **Check new version:** Check new version on start
 
@@ -68,3 +68,4 @@ If you are not using a standard theme Make some code edits to connect to your th
 
 - **Add TFive Credit:** Add TFive Credit in mod menu
 
+- **Remove Other ABI:** Remove other type ABI Ex. If Type ABI is arm64, the tool automatic delete armv7 lib directory
