@@ -56,13 +56,13 @@ If you are not using a standard theme Make some code edits to connect to your th
 
 ![](https://i.imgur.com/W5of12D.png)
 
+- **Remove temp:** Always delete the temp directory after compiling
+
 - **Always Overwrite:** Will not show a message box asking if you want to overwrite?
 
 - **Merge Apk:** Merge the xApk or Apks to a Apk
 
 - **Check new version:** Check new version on start
-
-- **Remove temp:** Always delete the temp directory after compiling
 
 - **Open Output:** Open ouput directory after compile
 
